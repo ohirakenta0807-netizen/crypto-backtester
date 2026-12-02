@@ -1,0 +1,230 @@
+{
+  "1h": {
+    "bars": 4345,
+    "mean_abs_bar_move_pct": 0.283,
+    "strategies": {
+      "SMA 10/50 bars": {
+        "total_return_pct": -12.1,
+        "max_drawdown_pct": -25.56,
+        "trades": 126,
+        "closed_trades": 63,
+        "win_rate_pct": 25.4,
+        "final_equity": 87895.74
+      },
+      "SMA 20/60 bars": {
+        "total_return_pct": -6.06,
+        "max_drawdown_pct": -25.27,
+        "trades": 84,
+        "closed_trades": 42,
+        "win_rate_pct": 23.8,
+        "final_equity": 93938.53
+      },
+      "SMA 240/1200 (10d/50d)": {
+        "total_return_pct": 21.78,
+        "max_drawdown_pct": -8.57,
+        "trades": 2,
+        "closed_trades": 1,
+        "win_rate_pct": 100.0,
+        "final_equity": 121781.04
+      },
+      "Buy & hold": {
+        "total_return_pct": -11.11,
+        "max_drawdown_pct": -36.09,
+        "trades": 1,
+        "closed_trades": 0,
+        "win_rate_pct": 0.0,
+        "final_equity": 88891.42
+      }
+    }
+  },
+  "2h": {
+    "bars": 2173,
+    "mean_abs_bar_move_pct": 0.406,
+    "strategies": {
+      "SMA 10/50 bars": {
+        "total_return_pct": -13.84,
+        "max_drawdown_pct": -21.9,
+        "trades": 54,
+        "closed_trades": 27,
+        "win_rate_pct": 22.2,
+        "final_equity": 86160.01
+      },
+      "SMA 20/60 bars": {
+        "total_return_pct": -18.69,
+        "max_drawdown_pct": -25.97,
+        "trades": 50,
+        "closed_trades": 25,
+        "win_rate_pct": 32.0,
+        "final_equity": 81314.08
+      },
+      "SMA 120/600 (10d/50d)": {
+        "total_return_pct": 22.1,
+        "max_drawdown_pct": -8.08,
+        "trades": 2,
+        "closed_trades": 1,
+        "win_rate_pct": 100.0,
+        "final_equity": 122098.43
+      },
+      "Buy & hold": {
+        "total_return_pct": -9.67,
+        "max_drawdown_pct": -35.75,
+        "trades": 1,
+        "closed_trades": 0,
+        "win_rate_pct": 0.0,
+        "final_equity": 90329.64
+      }
+    }
+  },
+  "4h": {
+    "bars": 1087,
+    "mean_abs_bar_move_pct": 0.565,
+    "strategies": {
+      "SMA 10/50 bars": {
+        "total_return_pct": -0.55,
+        "max_drawdown_pct": -17.83,
+        "trades": 24,
+        "closed_trades": 12,
+        "win_rate_pct": 25.0,
+        "final_equity": 99449.2
+      },
+      "SMA 20/60 bars": {
+        "total_return_pct": 12.0,
+        "max_drawdown_pct": -12.13,
+        "trades": 16,
+        "closed_trades": 8,
+        "win_rate_pct": 37.5,
+        "final_equity": 112001.95
+      },
+      "SMA 60/300 (10d/50d)": {
+        "total_return_pct": 22.46,
+        "max_drawdown_pct": -8.08,
+        "trades": 2,
+        "closed_trades": 1,
+        "win_rate_pct": 100.0,
+        "final_equity": 122464.56
+      },
+      "Buy & hold": {
+        "total_return_pct": -11.52,
+        "max_drawdown_pct": -34.67,
+        "trades": 1,
+        "closed_trades": 0,
+        "win_rate_pct": 0.0,
+        "final_equity": 88478.3
+      }
+    }
+  },
+  "8h": {
+    "bars": 544,
+    "mean_abs_bar_move_pct": 0.814,
+    "strategies": {
+      "SMA 10/50 bars": {
+        "total_return_pct": 6.28,
+        "max_drawdown_pct": -7.55,
+        "trades": 14,
+        "closed_trades": 7,
+        "win_rate_pct": 42.9,
+        "final_equity": 106284.48
+      },
+      "SMA 20/60 bars": {
+        "total_return_pct": 0.46,
+        "max_drawdown_pct": -10.6,
+        "trades": 10,
+        "closed_trades": 5,
+        "win_rate_pct": 40.0,
+        "final_equity": 100455.6
+      },
+      "SMA 30/150 (10d/50d)": {
+        "total_return_pct": 22.17,
+        "max_drawdown_pct": -7.97,
+        "trades": 2,
+        "closed_trades": 1,
+        "win_rate_pct": 100.0,
+        "final_equity": 122170.43
+      },
+      "Buy & hold": {
+        "total_return_pct": -9.97,
+        "max_drawdown_pct": -33.16,
+        "trades": 1,
+        "closed_trades": 0,
+        "win_rate_pct": 0.0,
+        "final_equity": 90031.7
+      }
+    }
+  },
+  "12h": {
+    "bars": 363,
+    "mean_abs_bar_move_pct": 0.963,
+    "strategies": {
+      "SMA 10/50 bars": {
+        "total_return_pct": 1.61,
+        "max_drawdown_pct": -9.22,
+        "trades": 8,
+        "closed_trades": 4,
+        "win_rate_pct": 25.0,
+        "final_equity": 101605.43
+      },
+      "SMA 20/60 bars": {
+        "total_return_pct": -4.94,
+        "max_drawdown_pct": -10.5,
+        "trades": 6,
+        "closed_trades": 3,
+        "win_rate_pct": 33.3,
+        "final_equity": 95057.87
+      },
+      "SMA 20/100 (10d/50d)": {
+        "total_return_pct": 21.93,
+        "max_drawdown_pct": -7.65,
+        "trades": 2,
+        "closed_trades": 1,
+        "win_rate_pct": 100.0,
+        "final_equity": 121927.3
+      },
+      "Buy & hold": {
+        "total_return_pct": -7.23,
+        "max_drawdown_pct": -32.89,
+        "trades": 1,
+        "closed_trades": 0,
+        "win_rate_pct": 0.0,
+        "final_equity": 92769.16
+      }
+    }
+  },
+  "24h": {
+    "bars": 182,
+    "mean_abs_bar_move_pct": 1.42,
+    "strategies": {
+      "SMA 10/50 bars": {
+        "total_return_pct": 16.27,
+        "max_drawdown_pct": -7.7,
+        "trades": 4,
+        "closed_trades": 2,
+        "win_rate_pct": 100.0,
+        "final_equity": 116274.36
+      },
+      "SMA 20/60 bars": {
+        "total_return_pct": 21.68,
+        "max_drawdown_pct": -10.87,
+        "trades": 2,
+        "closed_trades": 1,
+        "win_rate_pct": 100.0,
+        "final_equity": 121684.77
+      },
+      "SMA 10/50 (10d/50d)": {
+        "total_return_pct": 16.27,
+        "max_drawdown_pct": -7.7,
+        "trades": 4,
+        "closed_trades": 2,
+        "win_rate_pct": 100.0,
+        "final_equity": 116274.36
+      },
+      "Buy & hold": {
+        "total_return_pct": -6.91,
+        "max_drawdown_pct": -32.08,
+        "trades": 1,
+        "closed_trades": 0,
+        "win_rate_pct": 0.0,
+        "final_equity": 93087.48
+      }
+    }
+  }
+}
