@@ -1,0 +1,209 @@
+{
+  "1h": {
+    "bars": 4345,
+    "strategies": {
+      "SMA 10/50 gap 0.0%": {
+        "total_return_pct": -12.1,
+        "max_drawdown_pct": -25.56,
+        "trades": 126,
+        "closed_trades": 63,
+        "win_rate_pct": 25.4,
+        "final_equity": 87895.74
+      },
+      "SMA 10/50 gap 0.2%": {
+        "total_return_pct": -4.5,
+        "max_drawdown_pct": -21.26,
+        "trades": 104,
+        "closed_trades": 52,
+        "win_rate_pct": 30.8,
+        "final_equity": 95501.29
+      },
+      "SMA 10/50 gap 0.5%": {
+        "total_return_pct": 0.85,
+        "max_drawdown_pct": -15.8,
+        "trades": 74,
+        "closed_trades": 37,
+        "win_rate_pct": 29.7,
+        "final_equity": 100848.98
+      },
+      "SMA 10/50 gap 1.0%": {
+        "total_return_pct": -5.71,
+        "max_drawdown_pct": -23.03,
+        "trades": 50,
+        "closed_trades": 25,
+        "win_rate_pct": 20.0,
+        "final_equity": 94290.37
+      },
+      "SMA 20/60 gap 0.0%": {
+        "total_return_pct": -6.06,
+        "max_drawdown_pct": -25.27,
+        "trades": 84,
+        "closed_trades": 42,
+        "win_rate_pct": 23.8,
+        "final_equity": 93938.53
+      },
+      "SMA 20/60 gap 0.2%": {
+        "total_return_pct": -7.42,
+        "max_drawdown_pct": -24.66,
+        "trades": 68,
+        "closed_trades": 34,
+        "win_rate_pct": 23.5,
+        "final_equity": 92575.41
+      },
+      "SMA 20/60 gap 0.5%": {
+        "total_return_pct": -12.88,
+        "max_drawdown_pct": -25.85,
+        "trades": 58,
+        "closed_trades": 29,
+        "win_rate_pct": 20.7,
+        "final_equity": 87117.15
+      },
+      "SMA 20/60 gap 1.0%": {
+        "total_return_pct": -6.33,
+        "max_drawdown_pct": -24.43,
+        "trades": 36,
+        "closed_trades": 18,
+        "win_rate_pct": 22.2,
+        "final_equity": 93669.68
+      }
+    }
+  },
+  "4h": {
+    "bars": 1087,
+    "strategies": {
+      "SMA 10/50 gap 0.0%": {
+        "total_return_pct": -0.55,
+        "max_drawdown_pct": -17.83,
+        "trades": 24,
+        "closed_trades": 12,
+        "win_rate_pct": 25.0,
+        "final_equity": 99449.2
+      },
+      "SMA 10/50 gap 0.2%": {
+        "total_return_pct": -1.96,
+        "max_drawdown_pct": -19.53,
+        "trades": 24,
+        "closed_trades": 12,
+        "win_rate_pct": 25.0,
+        "final_equity": 98039.97
+      },
+      "SMA 10/50 gap 0.5%": {
+        "total_return_pct": 0.13,
+        "max_drawdown_pct": -16.4,
+        "trades": 24,
+        "closed_trades": 12,
+        "win_rate_pct": 25.0,
+        "final_equity": 100134.45
+      },
+      "SMA 10/50 gap 1.0%": {
+        "total_return_pct": 8.6,
+        "max_drawdown_pct": -11.41,
+        "trades": 20,
+        "closed_trades": 10,
+        "win_rate_pct": 30.0,
+        "final_equity": 108603.1
+      },
+      "SMA 20/60 gap 0.0%": {
+        "total_return_pct": 12.0,
+        "max_drawdown_pct": -12.13,
+        "trades": 16,
+        "closed_trades": 8,
+        "win_rate_pct": 37.5,
+        "final_equity": 112001.95
+      },
+      "SMA 20/60 gap 0.2%": {
+        "total_return_pct": 6.42,
+        "max_drawdown_pct": -10.87,
+        "trades": 16,
+        "closed_trades": 8,
+        "win_rate_pct": 37.5,
+        "final_equity": 106415.69
+      },
+      "SMA 20/60 gap 0.5%": {
+        "total_return_pct": 9.68,
+        "max_drawdown_pct": -8.17,
+        "trades": 14,
+        "closed_trades": 7,
+        "win_rate_pct": 42.9,
+        "final_equity": 109678.52
+      },
+      "SMA 20/60 gap 1.0%": {
+        "total_return_pct": 5.17,
+        "max_drawdown_pct": -9.68,
+        "trades": 14,
+        "closed_trades": 7,
+        "win_rate_pct": 42.9,
+        "final_equity": 105171.04
+      }
+    }
+  },
+  "8h": {
+    "bars": 544,
+    "strategies": {
+      "SMA 10/50 gap 0.0%": {
+        "total_return_pct": 6.28,
+        "max_drawdown_pct": -7.55,
+        "trades": 14,
+        "closed_trades": 7,
+        "win_rate_pct": 42.9,
+        "final_equity": 106284.48
+      },
+      "SMA 10/50 gap 0.2%": {
+        "total_return_pct": 8.6,
+        "max_drawdown_pct": -6.86,
+        "trades": 12,
+        "closed_trades": 6,
+        "win_rate_pct": 50.0,
+        "final_equity": 108604.39
+      },
+      "SMA 10/50 gap 0.5%": {
+        "total_return_pct": 11.48,
+        "max_drawdown_pct": -7.06,
+        "trades": 10,
+        "closed_trades": 5,
+        "win_rate_pct": 60.0,
+        "final_equity": 111484.34
+      },
+      "SMA 10/50 gap 1.0%": {
+        "total_return_pct": 8.66,
+        "max_drawdown_pct": -6.8,
+        "trades": 10,
+        "closed_trades": 5,
+        "win_rate_pct": 40.0,
+        "final_equity": 108661.15
+      },
+      "SMA 20/60 gap 0.0%": {
+        "total_return_pct": 0.46,
+        "max_drawdown_pct": -10.6,
+        "trades": 10,
+        "closed_trades": 5,
+        "win_rate_pct": 40.0,
+        "final_equity": 100455.6
+      },
+      "SMA 20/60 gap 0.2%": {
+        "total_return_pct": -2.59,
+        "max_drawdown_pct": -11.28,
+        "trades": 10,
+        "closed_trades": 5,
+        "win_rate_pct": 40.0,
+        "final_equity": 97413.17
+      },
+      "SMA 20/60 gap 0.5%": {
+        "total_return_pct": -0.11,
+        "max_drawdown_pct": -9.98,
+        "trades": 10,
+        "closed_trades": 5,
+        "win_rate_pct": 40.0,
+        "final_equity": 99888.56
+      },
+      "SMA 20/60 gap 1.0%": {
+        "total_return_pct": 0.38,
+        "max_drawdown_pct": -11.1,
+        "trades": 6,
+        "closed_trades": 3,
+        "win_rate_pct": 66.7,
+        "final_equity": 100381.22
+      }
+    }
+  }
+}

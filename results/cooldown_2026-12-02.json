@@ -1,0 +1,161 @@
+{
+  "1h": {
+    "bars": 4345,
+    "strategies": {
+      "SMA 10/50 cooldown 0 bars": {
+        "total_return_pct": -12.1,
+        "max_drawdown_pct": -25.56,
+        "trades": 126,
+        "closed_trades": 63,
+        "win_rate_pct": 25.4,
+        "final_equity": 87895.74
+      },
+      "SMA 10/50 cooldown 5 bars": {
+        "total_return_pct": -13.49,
+        "max_drawdown_pct": -25.81,
+        "trades": 124,
+        "closed_trades": 62,
+        "win_rate_pct": 24.2,
+        "final_equity": 86514.69
+      },
+      "SMA 10/50 cooldown 10 bars": {
+        "total_return_pct": -12.18,
+        "max_drawdown_pct": -26.38,
+        "trades": 120,
+        "closed_trades": 60,
+        "win_rate_pct": 25.0,
+        "final_equity": 87824.26
+      },
+      "SMA 20/60 cooldown 0 bars": {
+        "total_return_pct": -6.06,
+        "max_drawdown_pct": -25.27,
+        "trades": 84,
+        "closed_trades": 42,
+        "win_rate_pct": 23.8,
+        "final_equity": 93938.53
+      },
+      "SMA 20/60 cooldown 5 bars": {
+        "total_return_pct": -5.73,
+        "max_drawdown_pct": -25.01,
+        "trades": 84,
+        "closed_trades": 42,
+        "win_rate_pct": 23.8,
+        "final_equity": 94266.56
+      },
+      "SMA 20/60 cooldown 10 bars": {
+        "total_return_pct": -4.76,
+        "max_drawdown_pct": -24.87,
+        "trades": 84,
+        "closed_trades": 42,
+        "win_rate_pct": 26.2,
+        "final_equity": 95240.31
+      }
+    }
+  },
+  "4h": {
+    "bars": 1087,
+    "strategies": {
+      "SMA 10/50 cooldown 0 bars": {
+        "total_return_pct": -0.55,
+        "max_drawdown_pct": -17.83,
+        "trades": 24,
+        "closed_trades": 12,
+        "win_rate_pct": 25.0,
+        "final_equity": 99449.2
+      },
+      "SMA 10/50 cooldown 5 bars": {
+        "total_return_pct": -0.55,
+        "max_drawdown_pct": -17.83,
+        "trades": 24,
+        "closed_trades": 12,
+        "win_rate_pct": 25.0,
+        "final_equity": 99449.2
+      },
+      "SMA 10/50 cooldown 10 bars": {
+        "total_return_pct": -0.53,
+        "max_drawdown_pct": -17.83,
+        "trades": 24,
+        "closed_trades": 12,
+        "win_rate_pct": 25.0,
+        "final_equity": 99468.0
+      },
+      "SMA 20/60 cooldown 0 bars": {
+        "total_return_pct": 12.0,
+        "max_drawdown_pct": -12.13,
+        "trades": 16,
+        "closed_trades": 8,
+        "win_rate_pct": 37.5,
+        "final_equity": 112001.95
+      },
+      "SMA 20/60 cooldown 5 bars": {
+        "total_return_pct": 12.0,
+        "max_drawdown_pct": -12.13,
+        "trades": 16,
+        "closed_trades": 8,
+        "win_rate_pct": 37.5,
+        "final_equity": 112001.95
+      },
+      "SMA 20/60 cooldown 10 bars": {
+        "total_return_pct": 12.0,
+        "max_drawdown_pct": -12.13,
+        "trades": 16,
+        "closed_trades": 8,
+        "win_rate_pct": 37.5,
+        "final_equity": 112001.95
+      }
+    }
+  },
+  "8h": {
+    "bars": 544,
+    "strategies": {
+      "SMA 10/50 cooldown 0 bars": {
+        "total_return_pct": 6.28,
+        "max_drawdown_pct": -7.55,
+        "trades": 14,
+        "closed_trades": 7,
+        "win_rate_pct": 42.9,
+        "final_equity": 106284.48
+      },
+      "SMA 10/50 cooldown 5 bars": {
+        "total_return_pct": 8.81,
+        "max_drawdown_pct": -7.55,
+        "trades": 14,
+        "closed_trades": 7,
+        "win_rate_pct": 42.9,
+        "final_equity": 108806.57
+      },
+      "SMA 10/50 cooldown 10 bars": {
+        "total_return_pct": 9.17,
+        "max_drawdown_pct": -7.55,
+        "trades": 12,
+        "closed_trades": 6,
+        "win_rate_pct": 50.0,
+        "final_equity": 109169.96
+      },
+      "SMA 20/60 cooldown 0 bars": {
+        "total_return_pct": 0.46,
+        "max_drawdown_pct": -10.6,
+        "trades": 10,
+        "closed_trades": 5,
+        "win_rate_pct": 40.0,
+        "final_equity": 100455.6
+      },
+      "SMA 20/60 cooldown 5 bars": {
+        "total_return_pct": 0.46,
+        "max_drawdown_pct": -10.6,
+        "trades": 10,
+        "closed_trades": 5,
+        "win_rate_pct": 40.0,
+        "final_equity": 100455.6
+      },
+      "SMA 20/60 cooldown 10 bars": {
+        "total_return_pct": 0.46,
+        "max_drawdown_pct": -10.6,
+        "trades": 10,
+        "closed_trades": 5,
+        "win_rate_pct": 40.0,
+        "final_equity": 100455.6
+      }
+    }
+  }
+}
